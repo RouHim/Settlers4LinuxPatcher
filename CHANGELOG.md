@@ -1,3 +1,5 @@
+## [1.4.22](https://github.com/RouHim/Settlers4LinuxPatcher/compare/1.4.21...1.4.22) (2026-12-05)
+
 ## [1.4.21](https://github.com/RouHim/Settlers4LinuxPatcher/compare/1.4.20...1.4.21) (2026-11-21)
 
 ## [1.4.20](https://github.com/RouHim/Settlers4LinuxPatcher/compare/1.4.19...1.4.20) (2026-11-08)
